@@ -25,20 +25,20 @@
         })();
     </script>
     <link rel="stylesheet" href="fonts/fonts.css?v=20260911">
-    <link rel="stylesheet" href="styles.css?v=20261118">
-    <script src="main.js?v=20261118" defer></script>
+    <link rel="stylesheet" href="styles.css?v=20261210">
+    <script src="main.js?v=20261210" defer></script>
 </head>
 <body>
     <a class="skip-link" href="#main-content">Skip to main content</a>
-    <!-- Top bar -->
     <header class="topbar">
         <div class="topbar-inner">
-            <a href="index.html" class="site-name">Yifei Zhang</a>
+            <a href="index.html" class="site-name"><span class="brand-name">Yifei Zhang <span lang="zh-Hans">张逸飞</span></span></a>
             <nav aria-label="Main navigation">
                 <ul>
                     <li><a href="#news">News</a></li>
                     <li><a href="publications.html">Publications</a></li>
-                    <li><a href="#experiences">Experiences</a></li>
+                    <li><a href="#education">Education</a></li>
+                    <li><a href="#internships">Internships</a></li>
                 </ul>
             </nav>
             <button id="theme-toggle" class="theme-toggle" type="button" title="Switch to dark mode" aria-label="Dark mode" aria-pressed="false" hidden>
@@ -49,367 +49,263 @@
     </header>
 
     <main id="main-content" class="container" tabindex="-1">
-        <!-- Hero -->
         <div class="hero">
-            <img src="img/optimized/pic_image-132.webp" srcset="img/optimized/pic_image-132.webp 132w, img/optimized/pic_image-264.webp 264w" sizes="132px" width="132" height="132" alt="Yifei Zhang" class="hero-photo" fetchpriority="high" decoding="async">
-            <div class="hero-text">
-                <h1>Yifei Zhang (张逸飞)</h1>
-                <p class="hero-sub">Per aspera ad astra</p>
-                <p class="hero-email">
-                    <svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#envelope"></use></svg>
-                    <a href="mailto:yf_zhang@smail.nju.edu.cn">yf_zhang@smail.nju.edu.cn</a>
-                </p>
-                <div class="social-links">
-                    <a href="https://scholar.google.com/citations?hl=en&user=b4rGdr4AAAAJ" target="_blank" rel="noopener">
-                        <svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#graduation-cap"></use></svg>Google Scholar
-                    </a>
-                    <a href="https://github.com/Hoder-zyf" target="_blank" rel="noopener">
-                        <svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#github"></use></svg>GitHub
-                    </a>
-                    <a href="https://www.linkedin.com/in/yifei-zhang-8087521b3/" target="_blank" rel="noopener">
-                        <svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#linkedin"></use></svg>LinkedIn
-                    </a>
-                </div>
+            <div class="identity">
+                <img src="img/optimized/pic_image-264.webp" srcset="img/optimized/pic_image-132.webp 132w, img/optimized/pic_image-264.webp 264w" sizes="(max-width: 680px) 128px, 240px" width="264" height="264" alt="Pixel-art portrait of Yifei Zhang" class="hero-photo" fetchpriority="high" decoding="async">
+                <h1 class="profile-name">Yifei Zhang <span lang="zh-Hans">张逸飞</span></h1>
+                <p class="hero-sub" lang="la">Per aspera ad astra</p>
             </div>
+            <section class="profile-intro" aria-label="Introduction">
+                <div class="about-text">
+                    <p>I'm a master's student in Financial Engineering and Fintech at <a href="https://www.nju.edu.cn/en" target="_blank" rel="noopener">Nanjing University</a>, advised by <a href="https://sme.nju.edu.cn/yhh/list.htm" target="_blank" rel="noopener">Prof. Honghai Yu</a>. I also earned my bachelor's degree in Computer Science and Technology (Fintech) from Nanjing University as part of the <strong>Top Talent Program</strong>.</p>
+                    <p>At Century Frontier, I'm an Agentic Quant Research Intern working on <strong>AutoResearch for quantitative finance</strong>. I'm interested in how autonomous agents can carry out research, a question that connects my work in <strong>AI4AI</strong> and <strong>FinTech</strong>.</p>
+                    <p>As a research assistant at CUHK-Shenzhen, I studied large language models for finance with <a href="https://sds.cuhk.edu.cn/teacher/571" target="_blank" rel="noopener">Prof. Benyou Wang</a>. I then studied autonomous agents with <a href="https://scholar.google.com/citations?user=QBQRlgYAAAAJ&hl=en" target="_blank" rel="noopener">Xiao Yang</a> during an internship at <a href="https://www.microsoft.com/en-us/research/lab/microsoft-research-asia/" target="_blank" rel="noopener">Microsoft Research Asia</a>. At XYZ AI LAB, Xiao Yang and <a href="https://sites.google.com/view/jiangbian" target="_blank" rel="noopener">Jiang Bian</a> advised my research on LLM post-training.</p>
+                    <p>I've published at <em>NeurIPS</em>, <em>ICML</em>, and <em>ACL</em>. One of my papers won the <strong>Best Paper Award</strong> at the ICLR 2025 Workshop on Advances in Financial AI, where I gave an oral presentation in Singapore.</p>
+                </div>
+                <div class="identity-contact">
+                    <p class="hero-email">
+                        <a href="mailto:yf_zhang@smail.nju.edu.cn"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#envelope"></use></svg> yf_zhang@smail.nju.edu.cn</a>
+                    </p>
+                    <div class="social-links">
+                        <a href="https://scholar.google.com/citations?hl=en&user=b4rGdr4AAAAJ" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#graduation-cap"></use></svg> Google Scholar</a>
+                        <a href="https://github.com/Hoder-zyf" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#github"></use></svg> GitHub</a>
+                        <a href="https://www.linkedin.com/in/yifei-zhang-8087521b3/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#linkedin"></use></svg> LinkedIn</a>
+                        <a href="img/wechat.png" id="wechat-link"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#weixin"></use></svg> WeChat</a>
+                    </div>
+                </div>
+            </section>
         </div>
 
-        <!-- About -->
-        <section id="about">
-            <div class="about-text">
-                <p>I'm a master's student in Financial Engineering and Fintech at <a href="https://www.nju.edu.cn/en" target="_blank" rel="noopener">Nanjing University</a>, advised by <a href="https://sme.nju.edu.cn/yhh/list.htm" target="_blank" rel="noopener">Prof. Honghai Yu</a>. I also earned my bachelor's degree in Computer Science and Technology from Nanjing University.</p>
-
-                <p>At Century Frontier, I'm an Agentic Quant Research Intern working on <strong>AutoResearch for quantitative finance</strong>. I'm interested in how autonomous agents can carry out research, a question that connects my work in <strong>AI4AI</strong> and <strong>FinTech</strong>.</p>
-
-                <p>As a research assistant at CUHK-Shenzhen, I studied large language models for finance with <a href="https://sds.cuhk.edu.cn/teacher/571" target="_blank" rel="noopener">Prof. Benyou Wang</a>. I then studied autonomous agents with <a href="https://www.microsoft.com/en-us/research/people/xiaoyang/" target="_blank" rel="noopener">Xiao Yang</a> during an internship at <a href="https://www.microsoft.com/en-us/research/lab/microsoft-research-asia/" target="_blank" rel="noopener">Microsoft Research Asia</a>. At XYZ AI LAB, Xiao Yang and <a href="https://sites.google.com/view/jiangbian" target="_blank" rel="noopener">Jiang Bian</a> advised my research on LLM post-training.</p>
-
-                <p>I've published at <em>NeurIPS</em>, <em>ICML</em>, and <em>ACL</em>. One of my papers won the <strong>Best Paper Award</strong> at the ICLR 2025 Workshop on Advances in Financial AI, where I gave an oral presentation in Singapore.</p>
-            </div>
-        </section>
-
-        <!-- News -->
-        <section id="news" class="reveal">
-            <div class="sec-head">
-                <span class="sec-index" aria-hidden="true">01</span>
+        <section id="news" class="content-section reveal">
+            <div class="section-heading">
                 <h2>News</h2>
             </div>
-            <ul class="news-list" id="news-list">
-                <li class="news-item">
-                    <span class="news-date">11/2026</span>
-                    📄 One paper accepted for publication in <em>Systems Engineering — Theory &amp; Practice</em>.
-                </li>
-                <li class="news-item">
-                    <span class="news-date">10/2026</span>
-                    🏆 Received the <strong>National Scholarship</strong> at Nanjing University.
-                </li>
-                <li class="news-item">
-                    <span class="news-date">07/2026</span>
-                    🚀 Open-sourced <a href="https://huggingface.co/XYZAILab/XYZ-Aquila-pro" target="_blank" rel="noopener">XYZ-Aquila</a>, a family of Deep Search agents, together with the agent runtime harness <a href="https://github.com/XYZ-AI-Lab/AxisAgentic" target="_blank" rel="noopener">AxisAgentic</a>.
-                </li>
-                <li class="news-item">
-                    <span class="news-date">05/2026</span>
-                    🏆 Awarded the Kweichow Moutai <strong>"Pillars of the Nation" Talent Program</strong> (only 5 university-wide).
-                </li>
-                <li class="news-item">
-                    <span class="news-date">05/2026</span>
-                    📄 One paper accepted by <em>ICML 2026</em>. You can find the paper <a href="https://arxiv.org/abs/2603.01712" target="_blank" rel="noopener">here</a>.
-                </li>
-                <li class="news-item">
-                    <span class="news-date">04/2026</span>
-                    📄 One paper accepted by <em>ACL Findings 2026</em>. You can find the paper <a href="https://arxiv.org/abs/2603.01692" target="_blank" rel="noopener">here</a>.
-                </li>
-                <li class="news-item">
-                    <span class="news-date">10/2025</span>
-                    🏆 Receive the <strong>National Scholarship</strong> at Nanjing University.
-                </li>
-                <li class="news-item">
-                    <span class="news-date">09/2025</span>
-                    📄 One paper accepted by <em>NeurIPS 2025</em>. You can find the paper <a href="https://arxiv.org/abs/2502.01506" target="_blank" rel="noopener">here</a>.
-                </li>
-                <li class="news-item">
-                    <span class="news-date">08/2025</span>
-                    🎖️ One paper selected as the <strong>Outstanding Paper Award</strong> for the 7th Conference of the Chinese Society of Optimization, Overall Planning, and Economic Mathematics.
-                </li>
-                <li class="news-item">
-                    <span class="news-date">05/2025</span>
-                    🚀 Start my internship at MSRA-Beijing!
-                </li>
-                <li class="news-item">
-                    <span class="news-date">04/2025</span>
-                    🏅 Give a talk at Financial AI @ ICLR 2025 and won the <strong>Best Paper Award</strong> (1 out of 53). You can find the paper <a href="https://arxiv.org/abs/2502.01506" target="_blank" rel="noopener">here</a>.
-                </li>
-                <li class="news-item">
-                    <span class="news-date">01/2025</span>
-                    📝 One paper accepted by <em>NAACL Findings 2025</em>. You can find the paper <a href="https://arxiv.org/pdf/2410.14059" target="_blank" rel="noopener">here</a>.
-                </li>
-                <li class="news-item">
-                    <span class="news-date">09/2024</span>
-                    🎓 Begin new journey as a master student at <a href="https://www.nju.edu.cn/en" target="_blank" rel="noopener">Nanjing University</a>.
-                </li>
-                <li class="news-item">
-                    <span class="news-date">07/2024</span>
-                    🔬 Start a RA position at <a href="https://www.cuhk.edu.cn/en" target="_blank" rel="noopener">CUHK(SZ)</a> with <a href="https://wabyking.github.io/old.html" target="_blank" rel="noopener">Prof. Benyou Wang</a>.
-                </li>
-                <li class="news-item">
-                    <span class="news-date">06/2024</span>
-                    🎉 Graduate from Nanjing University!
-                </li>
-            </ul>
-
-            <div class="pagination" hidden>
-                <button class="pagination-btn" type="button" aria-controls="news-list" id="prev-btn">
-                    <svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#chevron-left"></use></svg> Prev
-                </button>
-                <span class="pagination-info" role="status" aria-live="polite" aria-atomic="true"><span class="sr-only">News page </span>
-                    <span id="current-page">1</span> / <span id="total-pages">3</span>
-                </span>
-                <button class="pagination-btn" type="button" aria-controls="news-list" id="next-btn">
-                    Next <svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#chevron-right"></use></svg>
-                </button>
+            <div class="section-body">
+                <ul class="news-list" id="news-list">
+                    <li class="news-item">
+                        <span class="news-date">11/2026</span>
+                        <span class="news-copy">One paper accepted for publication in <em>Systems Engineering — Theory &amp; Practice</em>.</span>
+                    </li>
+                    <li class="news-item">
+                        <span class="news-date">10/2026</span>
+                        <span class="news-copy">Received the <strong>National Scholarship</strong> at Nanjing University.</span>
+                    </li>
+                    <li class="news-item">
+                        <span class="news-date">07/2026</span>
+                        <span class="news-copy">Open-sourced <a href="https://huggingface.co/XYZAILab/XYZ-Aquila-pro" target="_blank" rel="noopener">XYZ-Aquila</a>, a family of Deep Search agents, together with the agent runtime harness <a href="https://github.com/XYZ-AI-Lab/AxisAgentic" target="_blank" rel="noopener">AxisAgentic</a>.</span>
+                    </li>
+                    <li class="news-item">
+                        <span class="news-date">05/2026</span>
+                        <span class="news-copy">Awarded the Kweichow Moutai <strong>"Pillars of the Nation" Talent Program</strong> (only 5 university-wide).</span>
+                    </li>
+                    <li class="news-item">
+                        <span class="news-date">05/2026</span>
+                        <span class="news-copy">One paper accepted by <em>ICML 2026</em>. You can find the paper <a href="https://arxiv.org/abs/2603.01712" target="_blank" rel="noopener">here</a>.</span>
+                    </li>
+                    <li class="news-item">
+                        <span class="news-date">04/2026</span>
+                        <span class="news-copy">One paper accepted by <em>ACL Findings 2026</em>. You can find the paper <a href="https://arxiv.org/abs/2603.01692" target="_blank" rel="noopener">here</a>.</span>
+                    </li>
+                    <li class="news-item">
+                        <span class="news-date">10/2025</span>
+                        <span class="news-copy">Receive the <strong>National Scholarship</strong> at Nanjing University.</span>
+                    </li>
+                    <li class="news-item">
+                        <span class="news-date">09/2025</span>
+                        <span class="news-copy">One paper accepted by <em>NeurIPS 2025</em>. You can find the paper <a href="https://arxiv.org/abs/2502.01506" target="_blank" rel="noopener">here</a>.</span>
+                    </li>
+                    <li class="news-item">
+                        <span class="news-date">08/2025</span>
+                        <span class="news-copy">One paper selected as the <strong>Outstanding Paper Award</strong> for the 7th Conference of the Chinese Society of Optimization, Overall Planning, and Economic Mathematics.</span>
+                    </li>
+                    <li class="news-item">
+                        <span class="news-date">05/2025</span>
+                        <span class="news-copy">Start my internship at MSRA-Beijing!</span>
+                    </li>
+                    <li class="news-item">
+                        <span class="news-date">04/2025</span>
+                        <span class="news-copy">Give a talk at Financial AI @ ICLR 2025 and won the <strong>Best Paper Award</strong> (1 out of 53). You can find the paper <a href="https://arxiv.org/abs/2502.01506" target="_blank" rel="noopener">here</a>.</span>
+                    </li>
+                    <li class="news-item">
+                        <span class="news-date">01/2025</span>
+                        <span class="news-copy">One paper accepted by <em>NAACL Findings 2025</em>. You can find the paper <a href="https://arxiv.org/pdf/2410.14059" target="_blank" rel="noopener">here</a>.</span>
+                    </li>
+                    <li class="news-item">
+                        <span class="news-date">09/2024</span>
+                        <span class="news-copy">Begin new journey as a master student at <a href="https://www.nju.edu.cn/en" target="_blank" rel="noopener">Nanjing University</a>.</span>
+                    </li>
+                    <li class="news-item">
+                        <span class="news-date">07/2024</span>
+                        <span class="news-copy">Start a RA position at <a href="https://www.cuhk.edu.cn/en" target="_blank" rel="noopener">CUHK(SZ)</a> with <a href="https://wabyking.github.io/old.html" target="_blank" rel="noopener">Prof. Benyou Wang</a>.</span>
+                    </li>
+                    <li class="news-item">
+                        <span class="news-date">06/2024</span>
+                        <span class="news-copy">Graduate from Nanjing University!</span>
+                    </li>
+                </ul>
+                <div class="pagination" hidden>
+                    <button class="pagination-btn" type="button" aria-controls="news-list" id="prev-btn">
+                        <svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#chevron-left"></use></svg> Prev
+                    </button>
+                    <span class="pagination-info" role="status" aria-live="polite" aria-atomic="true"><span class="sr-only">News page </span><span id="current-page">1</span> / <span id="total-pages">3</span></span>
+                    <button class="pagination-btn" type="button" aria-controls="news-list" id="next-btn">
+                        Next <svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#chevron-right"></use></svg>
+                    </button>
+                </div>
             </div>
         </section>
 
-        <!-- Selected Publications -->
-        <section id="publications" class="reveal">
-            <div class="sec-head">
-                <span class="sec-index" aria-hidden="true">02</span>
-                <h2>Selected Publications</h2>
-                <span class="sec-note">
-                    * equal contribution
-                    <a href="https://scholar.google.com/citations?user=b4rGdr4AAAAJ" target="_blank" rel="noopener">Google Scholar</a>
-                    <a href="publications.html">Full list →</a>
-                </span>
+        <section id="publications" class="content-section reveal">
+            <div class="section-heading">
+                <h2>Selected publications</h2>
+                <p>* equal contribution</p>
+                <a href="publications.html">View all publications</a>
             </div>
-
-            <!-- AI4AI at Scale -->
-            <article class="pub-entry pub-box">
-                <h3 class="pub-title">
-                    <a href="https://xyz-lab.ai/blogs/ai4ai-at-scale/assets/bounded-exploration-ai4ai-system-optimization.pdf" target="_blank" rel="noopener">AI4AI at Scale: A Full-Pipeline System for Enhancing LLM Agentic Capabilities</a>
-                </h3>
-                <div class="pub-authors">
-                    XYZ Agentic Team
-                </div>
-                <div class="pub-meta">
-                    <span class="pub-venue preprint">XYZ AI LAB Technical Report, 2026</span>
-                </div>
-                <div class="pub-tldr">
-                    <strong>TL;DR</strong> A <strong>bounded-exploration, verification-gated framework</strong> for improving complete agentic systems, instantiated in XYZ-Aquila, a family of open-weight Deep Search agents. XYZ-Aquila-pro records the highest reported score among all listed systems on BrowseComp-ZH, LiveBrowseComp, and WideSearch.
-                </div>
-                <div class="pub-links">
-                    <a href="https://xyz-lab.ai/blogs/ai4ai-at-scale/assets/bounded-exploration-ai4ai-system-optimization.pdf" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#file-pdf"></use></svg> PDF</a>
-                    <a href="https://huggingface.co/XYZAILab/XYZ-Aquila-pro" target="_blank" rel="noopener">🤗 Model</a>
-                    <a href="https://github.com/XYZ-AI-Lab/AxisAgentic" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#github"></use></svg> Harness<span class="github-stars" hidden data-repo="XYZ-AI-Lab/AxisAgentic"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#star"></use></svg><span class="star-count"></span><span class="sr-only"> GitHub stars</span></span></a>
-                </div>
-            </article>
-
-            <!-- RD-Agent project group -->
-            <div class="pub-group">
-                <div class="pub-group-head">
-                    <h3 class="pub-group-title">RD-Agent Project</h3>
-                    <div class="pub-group-summary">
-                        A unified research line on <strong>autonomous ML engineering agents</strong>. The technical report defines the RD-Agent framework, while the two follow-up papers study how the same project scales to <strong>Machine Learning Engineering (MLE) optimization</strong> and <strong>autonomous LLM fine-tuning</strong>.
-                    </div>
-                    <div class="pub-group-actions">
-                        <a href="https://github.com/microsoft/RD-Agent" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#github"></use></svg> RD-Agent Project<span class="github-stars" hidden data-repo="microsoft/RD-Agent"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#star"></use></svg><span class="star-count"></span><span class="sr-only"> GitHub stars</span></span></a>
-                    </div>
-                </div>
-
+            <div class="section-body publication-list">
                 <article class="pub-entry">
-                    <h4 class="pub-title">
-                        <a href="https://arxiv.org/abs/2505.14738" target="_blank" rel="noopener">R&amp;D-Agent: An LLM-Agent Framework Towards Autonomous Data Science</a>
-                        <span class="pub-scene">(Technical Report)</span>
-                    </h4>
-                    <div class="pub-authors">
-                        Xu Yang, Xiao Yang, Shikai Fang, <strong>Yifei Zhang</strong>, Jian Wang, <em>et al.</em>
-                    </div>
-                    <div class="pub-meta">
-                        <span class="pub-venue preprint">arXiv preprint 2025</span>
-                    </div>
-                    <div class="pub-desc">
-                        A <strong>top-performing open-source framework on MLE-Bench</strong> that structures autonomous data science into two parts: <strong>Research</strong> for proposing ideas and Development for turning them into executable solutions.
-                    </div>
+                    <h3 class="pub-title"><a href="https://xyz-lab.ai/blogs/ai4ai-at-scale/assets/bounded-exploration-ai4ai-system-optimization.pdf" target="_blank" rel="noopener">AI4AI at Scale: A Full-Pipeline System for Enhancing LLM Agentic Capabilities</a></h3>
+                    <div class="pub-authors">XYZ Agentic Team</div>
+                    <div class="pub-meta"><span class="pub-venue preprint">XYZ AI LAB Technical Report, 2026</span></div>
+                    <div class="pub-tldr">A <strong>bounded-exploration, verification-gated framework</strong> for improving complete agentic systems, instantiated in XYZ-Aquila, a family of open-weight Deep Search agents. XYZ-Aquila-pro records the highest reported score among all listed systems on BrowseComp-ZH, LiveBrowseComp, and WideSearch.</div>
                     <div class="pub-links">
-                        <a href="https://arxiv.org/abs/2505.14738" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#file-pdf"></use></svg> arXiv</a>
+                        <a href="https://xyz-lab.ai/blogs/ai4ai-at-scale/assets/bounded-exploration-ai4ai-system-optimization.pdf" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#file-pdf"></use></svg> PDF</a>
+                        <a href="https://huggingface.co/XYZAILab/XYZ-Aquila-pro" target="_blank" rel="noopener">🤗 Model</a>
+                        <a href="https://github.com/XYZ-AI-Lab/AxisAgentic" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#github"></use></svg> Harness<span class="github-stars" hidden data-repo="XYZ-AI-Lab/AxisAgentic"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#star"></use></svg><span class="star-count"></span><span class="sr-only"> GitHub stars</span></span></a>
                     </div>
                 </article>
 
-                <article class="pub-entry">
-                    <h4 class="pub-title">
-                        <a href="https://arxiv.org/abs/2603.01692" target="_blank" rel="noopener">Reasoning as Gradient: Scaling MLE Agents Beyond Tree Search</a>
-                        <span class="pub-scene">(MLE Setting of RD-Agent)</span>
-                    </h4>
-                    <div class="pub-authors">
-                        <strong>Yifei Zhang*</strong>, Xu Yang*, Xiao Yang*, Bowen Xian, Qizheng Li, <em>et al.</em>
+                <div class="pub-group">
+                    <div class="pub-group-head">
+                        <h3 class="pub-group-title">RD-Agent Project</h3>
+                        <div class="pub-group-summary">A unified research line on <strong>autonomous ML engineering agents</strong>. The technical report defines the RD-Agent framework, while the two follow-up papers study how the same project scales to <strong>Machine Learning Engineering (MLE) optimization</strong> and <strong>autonomous LLM fine-tuning</strong>.</div>
+                        <div class="pub-group-actions"><a href="https://github.com/microsoft/RD-Agent" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#github"></use></svg> RD-Agent Project<span class="github-stars" hidden data-repo="microsoft/RD-Agent"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#star"></use></svg><span class="star-count"></span><span class="sr-only"> GitHub stars</span></span></a></div>
                     </div>
-                    <div class="pub-meta">
-                        <span class="pub-venue">ACL Findings 2026</span>
-                    </div>
-                    <div class="pub-desc">
-                        The <strong>MLE setting of RD-Agent</strong>, where Gome sets the strongest open-source MLE result on MLE-Bench <strong>under a closed-world protocol</strong>. Its main finding is that as model reasoning capabilities improve, gradient-based optimization increasingly outperforms gradient-free tree search.
-                    </div>
-                    <div class="pub-links">
-                        <a href="https://arxiv.org/abs/2603.01692" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#file-pdf"></use></svg> arXiv</a>
-                        <a href="https://huggingface.co/datasets/amstrongzyf/Gome-GPT5-Traces" target="_blank" rel="noopener">🤗 Dataset</a>
-                    </div>
-                </article>
+                    <article class="pub-entry">
+                        <h4 class="pub-title"><a href="https://arxiv.org/abs/2505.14738" target="_blank" rel="noopener">R&amp;D-Agent: An LLM-Agent Framework Towards Autonomous Data Science</a> <span class="pub-scene">Technical Report</span></h4>
+                        <div class="pub-authors">Xu Yang, Xiao Yang, Shikai Fang, <strong>Yifei Zhang</strong>, Jian Wang, <em>et al.</em></div>
+                        <div class="pub-meta"><span class="pub-venue preprint">arXiv preprint 2025</span></div>
+                        <div class="pub-desc">A <strong>top-performing open-source framework on MLE-Bench</strong> that structures autonomous data science into two parts: <strong>Research</strong> for proposing ideas and Development for turning them into executable solutions.</div>
+                        <div class="pub-links"><a href="https://arxiv.org/abs/2505.14738" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#file-pdf"></use></svg> arXiv</a></div>
+                    </article>
+                    <article class="pub-entry">
+                        <h4 class="pub-title"><a href="https://arxiv.org/abs/2603.01692" target="_blank" rel="noopener">Reasoning as Gradient: Scaling MLE Agents Beyond Tree Search</a> <span class="pub-scene">MLE Setting of RD-Agent</span></h4>
+                        <div class="pub-authors"><strong>Yifei Zhang*</strong>, Xu Yang*, Xiao Yang*, Bowen Xian, Qizheng Li, <em>et al.</em></div>
+                        <div class="pub-meta"><span class="pub-venue">ACL Findings 2026</span></div>
+                        <div class="pub-desc">The <strong>MLE setting of RD-Agent</strong>, where Gome sets the strongest open-source MLE result on MLE-Bench <strong>under a closed-world protocol</strong>. Its main finding is that as model reasoning capabilities improve, gradient-based optimization increasingly outperforms gradient-free tree search.</div>
+                        <div class="pub-links">
+                            <a href="https://arxiv.org/abs/2603.01692" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#file-pdf"></use></svg> arXiv</a>
+                            <a href="https://huggingface.co/datasets/amstrongzyf/Gome-GPT5-Traces" target="_blank" rel="noopener">🤗 Dataset</a>
+                        </div>
+                    </article>
+                    <article class="pub-entry">
+                        <h4 class="pub-title"><a href="https://arxiv.org/abs/2603.01712" target="_blank" rel="noopener">FT-Dojo: Towards Autonomous LLM Fine-Tuning with Language Agents</a> <span class="pub-scene">Fine-Tuning Setting of RD-Agent</span></h4>
+                        <div class="pub-authors">Qizheng Li*, <strong>Yifei Zhang*</strong>, Xiao Yang*, Xu Yang*, Zhuo Wang, <em>et al.</em></div>
+                        <div class="pub-meta"><span class="pub-venue">ICML 2026</span></div>
+                        <div class="pub-desc">The <strong>fine-tuning setting of RD-Agent</strong>, introducing an interactive benchmark with <strong>13 tasks across 5 domains</strong> and FT-Agent, which achieves the best results on 10 of 13 tasks.</div>
+                        <div class="pub-links"><a href="https://arxiv.org/abs/2603.01712" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#file-pdf"></use></svg> arXiv</a></div>
+                    </article>
+                </div>
 
                 <article class="pub-entry">
-                    <h4 class="pub-title">
-                        <a href="https://arxiv.org/abs/2603.01712" target="_blank" rel="noopener">FT-Dojo: Towards Autonomous LLM Fine-Tuning with Language Agents</a>
-                        <span class="pub-scene">(Fine-Tuning Setting of RD-Agent)</span>
-                    </h4>
-                    <div class="pub-authors">
-                        Qizheng Li*, <strong>Yifei Zhang*</strong>, Xiao Yang*, Xu Yang*, Zhuo Wang, <em>et al.</em>
-                    </div>
+                    <h3 class="pub-title"><a href="https://arxiv.org/abs/2502.01506" target="_blank" rel="noopener">TwinMarket: A Scalable Behavioral and Social Simulation for Financial Markets</a></h3>
+                    <div class="pub-authors">Yuzhe Yang*, <strong>Yifei Zhang*</strong>, Minghao Wu*, Kaidi Zhang, Yunmiao Zhang, et al.</div>
                     <div class="pub-meta">
-                        <span class="pub-venue">ICML 2026</span>
+                        <span class="pub-venue">NeurIPS 2025</span>
+                        <span class="pub-award">Best Paper Award @ ICLR 2025 Workshop on Advances in Financial AI (1/53)</span>
                     </div>
-                    <div class="pub-desc">
-                        The <strong>fine-tuning setting of RD-Agent</strong>, introducing an interactive benchmark with <strong>13 tasks across 5 domains</strong> and FT-Agent, which achieves the best results on 10 of 13 tasks.
-                    </div>
+                    <div class="pub-tldr">A <strong>multi-agent simulation platform</strong> for financial markets that integrates behavioral economics and social network dynamics, enabling large-scale market experiments with diverse agent behaviors.</div>
                     <div class="pub-links">
-                        <a href="https://arxiv.org/abs/2603.01712" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#file-pdf"></use></svg> arXiv</a>
+                        <a href="https://arxiv.org/abs/2502.01506" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#file-pdf"></use></svg> arXiv</a>
+                        <a href="https://github.com/freedomintelligence/TwinMarket" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#github"></use></svg> Code<span class="github-stars" hidden data-repo="freedomintelligence/TwinMarket"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#star"></use></svg><span class="star-count"></span><span class="sr-only"> GitHub stars</span></span></a>
                     </div>
                 </article>
             </div>
-
-            <!-- TwinMarket -->
-            <article class="pub-entry pub-box">
-                <h3 class="pub-title">
-                    <a href="https://arxiv.org/abs/2502.01506" target="_blank" rel="noopener">TwinMarket: A Scalable Behavioral and Social Simulation for Financial Markets</a>
-                </h3>
-                <div class="pub-authors">
-                    Yuzhe Yang*, <strong>Yifei Zhang*</strong>, Minghao Wu*, Kaidi Zhang, Yunmiao Zhang, et al.
-                </div>
-                <div class="pub-meta">
-                    <span class="pub-venue">NeurIPS 2025</span>
-                    <span class="pub-award">🏆 Best Paper Award @ ICLR 2025 Workshop on Advances in Financial AI (1/53)</span>
-                </div>
-                <div class="pub-tldr">
-                    <strong>TL;DR</strong> A <strong>multi-agent simulation platform</strong> for financial markets that integrates behavioral economics and social network dynamics, enabling large-scale market experiments with diverse agent behaviors.
-                </div>
-                <div class="pub-links">
-                    <a href="https://arxiv.org/abs/2502.01506" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#file-pdf"></use></svg> arXiv</a>
-                    <a href="https://github.com/freedomintelligence/TwinMarket" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#github"></use></svg> Code<span class="github-stars" hidden data-repo="freedomintelligence/TwinMarket"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#star"></use></svg><span class="star-count"></span><span class="sr-only"> GitHub stars</span></span></a>
-                </div>
-            </article>
-
         </section>
 
-        <!-- Experiences -->
-        <section id="experiences" class="reveal">
-            <div class="sec-head">
-                <span class="sec-index" aria-hidden="true">03</span>
-                <h2>Education</h2>
-            </div>
-
-            <div class="exp-item">
-                <div class="exp-logo-wrap">
-                    <img src="img/nju.png" alt="NJU" class="exp-logo" width="24" height="24" loading="lazy" decoding="async">
-                </div>
-                <div>
-                    <div class="exp-header">
-                        <h3 class="exp-title">Nanjing University</h3>
-                        <div class="exp-date">2024.09 – Present</div>
+        <section id="education" class="content-section reveal">
+            <div class="section-heading"><h2>Education</h2></div>
+            <div class="section-body">
+                <div class="exp-item">
+                    <div class="exp-logo-wrap"><img src="img/nju.png" alt="" class="exp-logo" width="32" height="32" loading="lazy" decoding="async"></div>
+                    <div>
+                        <div class="exp-header"><h4 class="exp-title">Nanjing University</h4><div class="exp-date">2024.09 – Present</div></div>
+                        <div class="exp-role">Master's Student in Financial Engineering and Fintech</div>
+                        <div class="exp-advisor">School of Management &amp; Engineering | Advised by <a href="https://sme.nju.edu.cn/yhh/list.htm" target="_blank" rel="noopener">Prof. Honghai Yu</a></div>
                     </div>
-                    <div class="exp-role">Master's Student in Financial Engineering and Fintech</div>
-                    <div class="exp-advisor">School of Management & Engineering | Advised by <a href="https://sme.nju.edu.cn/yhh/list.htm" target="_blank" rel="noopener">Prof. Honghai Yu</a></div>
                 </div>
-            </div>
-
-            <div class="exp-item">
-                <div class="exp-logo-wrap">
-                    <img src="img/nju.png" alt="NJU" class="exp-logo" width="24" height="24" loading="lazy" decoding="async">
-                </div>
-                <div>
-                    <div class="exp-header">
-                        <h3 class="exp-title">Nanjing University</h3>
-                        <div class="exp-date">2020.09 – 2024.06</div>
+                <div class="exp-item">
+                    <div class="exp-logo-wrap"><img src="img/nju.png" alt="" class="exp-logo" width="32" height="32" loading="lazy" decoding="async"></div>
+                    <div>
+                        <div class="exp-header"><h4 class="exp-title">Nanjing University</h4><div class="exp-date">2020.09 – 2024.06</div></div>
+                        <div class="exp-role">Bachelor in Computer Science and Technology (Fintech)</div>
+                        <div class="exp-advisor">Computer &amp; Financial Engineering Experimental Class (<strong>Top Talent Program</strong>)</div>
                     </div>
-                    <div class="exp-role">Bachelor in Computer Science and Technology</div>
-                    <div class="exp-advisor">Computer & Financial Engineering Experimental Class (<strong>Top Talent Program</strong>)</div>
                 </div>
-            </div>
 
-            <div class="sec-head sec-head-gap">
-                <span class="sec-index" aria-hidden="true">04</span>
-                <h2>Internships</h2>
             </div>
+        </section>
 
-            <div class="exp-item">
-                <div class="exp-logo-wrap">
-                    <img src="img/century-frontier.png" alt="Century Frontier" class="exp-logo" width="24" height="24" loading="lazy" decoding="async">
-                </div>
-                <div>
-                    <div class="exp-header">
-                        <h3 class="exp-title">Century Frontier</h3>
-                        <div class="exp-date">2026.07 – Present</div>
+        <section id="internships" class="content-section reveal">
+            <div class="section-heading"><h2>Internships</h2></div>
+            <div class="section-body">
+                <div class="exp-item">
+                    <div class="exp-logo-wrap"><img src="img/century-frontier.png" alt="" class="exp-logo" width="32" height="32" loading="lazy" decoding="async"></div>
+                    <div>
+                        <div class="exp-header"><h4 class="exp-title">Century Frontier</h4><div class="exp-date">2026.07 – Present</div></div>
+                        <div class="exp-role">Agentic Quant Research Intern</div>
+                        <div class="exp-advisor">Working on <strong>AutoResearch in the quantitative area</strong>.</div>
                     </div>
-                    <div class="exp-role">Agentic Quant Research Intern</div>
-                    <div class="exp-advisor">Working on <strong>AutoResearch in the quantitative area</strong>.</div>
                 </div>
-            </div>
-
-            <div class="exp-item">
-                <div class="exp-logo-wrap">
-                    <img src="img/xyz-logo-black.svg" alt="XYZ AI LAB" class="exp-logo logo-light" width="24" height="24" loading="lazy" decoding="async">
-                    <img src="img/xyz-logo-white.svg" alt="XYZ AI LAB" class="exp-logo logo-dark" width="24" height="24" loading="lazy" decoding="async">
-                </div>
-                <div>
-                    <div class="exp-header">
-                        <h3 class="exp-title">XYZ AI LAB</h3>
-                        <div class="exp-date">2026.04 – 2026.07</div>
+                <div class="exp-item">
+                    <div class="exp-logo-wrap">
+                        <img src="img/xyz-logo-black.svg" alt="" class="exp-logo logo-light" width="32" height="32" loading="lazy" decoding="async">
+                        <img src="img/xyz-logo-white.svg" alt="" class="exp-logo logo-dark" width="32" height="32" loading="lazy" decoding="async">
                     </div>
-                    <div class="exp-role">Research Intern</div>
-                    <div class="exp-advisor">Focusing on <strong>AI4AI research on LLM Post-training</strong> | Advised by <a href="https://www.microsoft.com/en-us/research/people/xiaoyang/" target="_blank" rel="noopener">Xiao Yang</a> and <a href="https://sites.google.com/view/jiangbian" target="_blank" rel="noopener">Jiang Bian</a></div>
-                </div>
-            </div>
-
-            <div class="exp-item">
-                <div class="exp-logo-wrap">
-                    <img src="img/msra.png" alt="MSRA" class="exp-logo" width="24" height="24" loading="lazy" decoding="async">
-
-                </div>
-                <div>
-                    <div class="exp-header">
-                        <h3 class="exp-title">Microsoft Research Asia (MSRA)</h3>
-                        <div class="exp-date">2025.05 – 2026.01</div>
+                    <div>
+                        <div class="exp-header"><h4 class="exp-title">XYZ AI LAB</h4><div class="exp-date">2026.04 – 2026.07</div></div>
+                        <div class="exp-role">Research Intern</div>
+                        <div class="exp-advisor">Focusing on <strong>AI4AI research on LLM Post-training</strong> | Advised by <a href="https://scholar.google.com/citations?user=QBQRlgYAAAAJ&hl=en" target="_blank" rel="noopener">Xiao Yang</a> and <a href="https://sites.google.com/view/jiangbian" target="_blank" rel="noopener">Jiang Bian</a></div>
                     </div>
-                    <div class="exp-role">Research Intern</div>
-                    <div class="exp-advisor">Focusing on <strong>Autonomous Agent</strong> research | Advised by <a href="https://www.microsoft.com/en-us/research/people/xiaoyang/" target="_blank" rel="noopener">Xiao Yang</a></div>
                 </div>
-            </div>
-
-            <div class="exp-item">
-                <div class="exp-logo-wrap">
-                    <img src="img/optimized/cuhksz-48.webp" alt="CUHK" class="exp-logo" width="24" height="24" loading="lazy" decoding="async">
-
-                </div>
-                <div>
-                    <div class="exp-header">
-                        <h3 class="exp-title">CUHK-Shenzhen NLP Group</h3>
-                        <div class="exp-date">2024.07 – 2025.05</div>
+                <div class="exp-item">
+                    <div class="exp-logo-wrap"><img src="img/msra.png" alt="" class="exp-logo" width="32" height="32" loading="lazy" decoding="async"></div>
+                    <div>
+                        <div class="exp-header"><h4 class="exp-title">Microsoft Research Asia (MSRA)</h4><div class="exp-date">2025.05 – 2026.01</div></div>
+                        <div class="exp-role">Research Intern</div>
+                        <div class="exp-advisor">Focusing on <strong>Autonomous Agent</strong> research | Advised by <a href="https://scholar.google.com/citations?user=QBQRlgYAAAAJ&hl=en" target="_blank" rel="noopener">Xiao Yang</a></div>
                     </div>
-                    <div class="exp-role">Research Assistant</div>
-                    <div class="exp-advisor">Exploring <strong>Large Language Models in Finance</strong> | Advised by <a href="https://sds.cuhk.edu.cn/teacher/571" target="_blank" rel="noopener">Prof. Benyou Wang</a></div>
+                </div>
+                <div class="exp-item">
+                    <div class="exp-logo-wrap"><img src="img/optimized/cuhksz-48.webp" alt="" class="exp-logo" width="32" height="32" loading="lazy" decoding="async"></div>
+                    <div>
+                        <div class="exp-header"><h4 class="exp-title">CUHK-Shenzhen NLP Group</h4><div class="exp-date">2024.07 – 2025.05</div></div>
+                        <div class="exp-role">Research Assistant</div>
+                        <div class="exp-advisor">Exploring <strong>Large Language Models in Finance</strong> | Advised by <a href="https://sds.cuhk.edu.cn/teacher/571" target="_blank" rel="noopener">Prof. Benyou Wang</a></div>
+                    </div>
                 </div>
             </div>
         </section>
     </main>
 
-    <!-- Footer -->
     <footer>
         <div class="container">
             <p>&copy; 2024–<span id="year">2026</span> Yifei Zhang</p>
             <p><a href="mailto:yf_zhang@smail.nju.edu.cn">yf_zhang@smail.nju.edu.cn</a></p>
-            <p>Last updated: November 18, 2026</p>
+            <p>Last updated: December 10, 2026</p>
         </div>
     </footer>
 
-    <!-- Back to Top -->
+    <dialog id="wechat-modal" class="wechat-modal" aria-labelledby="wechat-title">
+        <div class="wechat-content">
+            <button type="button" class="wechat-close" aria-label="Close WeChat QR code" autofocus>&times;</button>
+            <h2 id="wechat-title"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#weixin"></use></svg> WeChat QR Code</h2>
+            <img src="img/optimized/wechat-560.webp" width="560" height="764" loading="lazy" decoding="async" alt="WeChat QR Code" id="wechat-qr">
+            <p>Scan the QR code to add me on WeChat</p>
+        </div>
+    </dialog>
+
     <button id="backToTop" class="back-to-top" type="button" hidden title="Back to top" aria-label="Back to top">
-        <svg aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <polyline points="18 15 12 9 6 15"></polyline>
-        </svg>
+        <svg aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"></polyline></svg>
     </button>
 </body>
 </html>
